@@ -42,14 +42,14 @@ Enfin, installer mongodb :
 `$ sudo apt-get install -y mongodb-org`
 
 Pour tester l'installation de mongodb, lancer le démon 
-`sudo service mongod start`
+`$ sudo service mongod start`
 Puis lancer la ligne de commande mongo
-`mongo`
+`$ mongo`
 
 ### Process manager : PM2
 
 Vous aurez aussi besoin du gestionnaire de processus PM2, l'installation est plus simple
-`npm install pm2@latest -g`
+`$ npm install pm2@latest -g`
 
 Tester avec la commande `pm2`
 
@@ -59,6 +59,14 @@ Les composants Polymer 1 sont distribués via Bower. Ce dernier est requis pour 
 
 Pour Ubuntu, l'installation de Bower nécessite la directive `--unsafe-perm`
 
-`npm install bower -g --unsafe-perm`
+`$ npm install bower -g --unsafe-perm`
 
+### Outil CLI pour Polymer
 
+Polymer propose un outil en ligne de commande qui facilite beaucoup le développement et le test de composants. Pour pouvoir utiliser les composants Polymer 1, il est nécessaire d'installer la version 1.1.0 (maximum) de l'outil.
+
+`$ npm install polymer-cli@1.0.0 -g --unsafe-perm`
+
+Tester l'installation avec :
+
+`$ polymer`
