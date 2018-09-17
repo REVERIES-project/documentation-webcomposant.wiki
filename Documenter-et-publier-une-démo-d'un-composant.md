@@ -46,3 +46,25 @@ L'URL de cette page est du type : https://reveries-project.github.io/my-componen
 ## Page de démonstration du composant
 
 La page de démonstration n'est pas obligatoire, elle permet cependant d'illustrer l'utilisation du composant telle que prévue à la conception. Cette page est rendue accessible via l'annotation 
+
+`<!--`
+
+`@demo demo/index.html`
+
+`-->`
+
+Placée avant le tag `<dom-module>`
+
+La démonstration est éditable depuis le fichier `demo/index.html` généré par polymer-cli. La ligne à éditer est située entre les tags `<demo-snippet>`:
+
+`<demo-snippet>`
+
+` <template>`
+
+`  <my-component my-property1="value1" my-property2="value2"></my-component>`
+
+` </template>`
+
+`</demo-snippet>`
+
+
