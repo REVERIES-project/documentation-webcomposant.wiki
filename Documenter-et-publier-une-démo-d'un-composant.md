@@ -19,7 +19,7 @@ Les composants *iron-component-page* et *iron-demo-helper* sont installés par d
 
 Cependant, **ces composants ne sont pas listés par défaut dans le fichier de dépendances bower.json**. Ceci est regrettable car il faut alors intégrer manuellement ces dépendances dans *bower.json* pour que la documentation soit accessible lors de la publication du composant sur github.
 
-En pratique, afin de rendre la documentation accessible depuis github, ajouter dans les dependances bower.json les deux composants:
+**En pratique, afin de rendre la documentation accessible depuis github, ajouter dans les dependances bower.json les deux composants:**
 
 `"dependencies": {`
 `  ...  `
