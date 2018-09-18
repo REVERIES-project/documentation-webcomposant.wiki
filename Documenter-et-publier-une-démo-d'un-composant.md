@@ -22,10 +22,15 @@ Cependant, **ces composants ne sont pas listés par défaut dans le fichier de d
 **En pratique, afin de rendre la documentation accessible depuis github, ajouter dans les dependances bower.json les deux composants:**
 
 `"dependencies": {`
+
 `  ...  `
+
 `  "iron-component-page": "PolymerElements/iron-component-page#^1.0.0",`
+
 `  "iron-demo-helpers": "PolymerElements/iron-demo-helpers#^1.0.0",`
+
 `  ...  `
+
 `  },`
 
 Utiliser ensuite le script *gp.sh* situé dans le repository documentation-webcomposant que vous consultez.
